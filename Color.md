@@ -3,8 +3,8 @@ The RGBA color model.
 ## Methods
 * Addition
 * Subtraction
-* Multiplication (Puts the properties to unit value (number/255) before multiplying)
-* Division (Puts the properties to unit value (number/255) before multiplying)
+* Multiplication (Puts the properties to unit value `number/255` before multiplying)
+* Division (Puts the properties to unit value `number/255` before multiplying)
 * Exponentiation
 * All Relational Operators
 
