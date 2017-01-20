@@ -1,0 +1,69 @@
+Vector that holds 2 coordinates in 2D space.
+
+## Methods
+* Addition
+* Subtraction
+* Unary
+* Multiplication
+* Division
+* Modulo
+* Exponentiation
+* All Relational Operators
+
+## Properties
+**Number** x = 0
+> Coordinate x.
+
+**Number** y = 0
+> Coordinate y.
+
+**Number** mag = 0
+> Magnitude. Total length of the vector.
+
+**Vector2** unit = [0, 0]
+> Unit vector.
+
+## Functions
+
+**Vector2** _Vector2_:new(**Number** x = 0, **Number** y = 0)
+* _x_ - Coordinate x.
+* _y_ - Coordinate y.
+
+> Creates and returns a new _Vector2_ object.
+
+**Number** _Vector2_:dot(**Vector2** b)
+* _b_ - Scalar vector.
+
+> Dot product.
+
+**Vector2** _Vector2_:lerp(**Vector2** b, **Number** delta)
+* _b_ - End point.
+* _delta_ - Interpolation progress (0 to 1).
+
+> Performs a linear interpolation between two _Vector2s_.
+
+**Number, Number** _Vector2_:components()
+
+> Returns all of its properties.
+
+**Vector2** _Vector2_:clone()
+
+> Creates a copy of this object.
+
+## Examples
+
+```
+local a = Vector2:new(5,5) -- Create a Vector2 with [5, 10] coordinates.
+local b = a:clone() -- Copy a's properties, but not directly pointing to 'a'.
+
+print(a == b) -- true
+print(a.mag) -- 7.0710678118654752440084436210485
+print(b.unit) -- 0.70710678118654752440084436210485, 0.70710678118654752440084436210485
+
+a.x = 10
+
+print(a == b) -- false
+
+print(a:components()) -- 10, 5
+print(b:components()) -- 5, 5
+```
