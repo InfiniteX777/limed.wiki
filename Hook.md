@@ -1,4 +1,4 @@
-Holds a callback function to be fired when 'hooked' to an event. (`Instance.event:connect(function)` will automatically create a _Hook_.) You can still manually create _Hooks_, but it's impractical.
+Holds a callback function to be fired when 'hooked' to an event. `Instance.event:connect(function)` will automatically create a _Hook_. You can still manually create _Hooks_, but it's impractical.
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
