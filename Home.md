@@ -1,7 +1,7 @@
 # limed
 A 2D library.
 ## Class
-Root
+[Root](https://github.com/InfiniteX777/limed/wiki/Root)
 
 Service
 
