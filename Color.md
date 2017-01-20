@@ -6,7 +6,7 @@ The RGBA color model.
 * Multiplication (Puts the properties to unit value (number/255) before multiplying)
 * Division (Puts the properties to unit value (number/255) before multiplying)
 * Exponentiation
-* Comparison Operators (=, >, <, >=, <=).
+* All Relational Operators
 
 ## Properties
 **Number** r = 0
