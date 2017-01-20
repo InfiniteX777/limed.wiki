@@ -8,10 +8,10 @@ Object
 Reference
 
 # API
-Color
+[Color](https://github.com/InfiniteX777/limed/wiki/Color)
 
-lemon
+[lemon](https://github.com/InfiniteX777/limed/wiki/lemon)
 
-Ray
+[Ray](https://github.com/InfiniteX777/limed/wiki/Ray)
 
-Vector2
+[Vector2](https://github.com/InfiniteX777/limed/wiki/Vector2)
