@@ -1,5 +1,9 @@
 Handles new assets and stores them.
 
+> Update: No
+
+> Draw: No
+
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
 ## Properties
