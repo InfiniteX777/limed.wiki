@@ -3,9 +3,9 @@ _[Root Class](https://github.com/InfiniteX777/limed/wiki/Root)_ - The most essen
 
 _[Service Class](https://github.com/InfiniteX777/limed/wiki/Service)_ - A globally accessible class.
 
-[Object Class](https://github.com/InfiniteX777/limed/wiki/Object) - An instantiable class.
+_[Object Class](https://github.com/InfiniteX777/limed/wiki/Object)_ - An instantiable class.
 
-[Reference Class](https://github.com/InfiniteX777/limed/wiki/Reference) - A restricted class.
+_[Reference Class](https://github.com/InfiniteX777/limed/wiki/Reference)_ - A restricted class.
 
 # API
 _[Color API](https://github.com/InfiniteX777/limed/wiki/Color)_ - RGBA color model.
