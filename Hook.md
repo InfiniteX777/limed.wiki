@@ -3,11 +3,9 @@ Holds a callback function to be fired when 'hooked' to an event. (`Instance.even
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
 ## Properties
-**function** func
-> The callback function.
+**function** func - The callback function.
 
-**Table** event
-> The event.
+**Table** event - The event.
 
 ## Functions
 
