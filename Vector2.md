@@ -10,6 +10,8 @@ Vector that holds 2 coordinates in 2D space.
 * Exponentiation
 * All Relational Operators
 
+> Can directly do arithmetic operations with another _Vector2_ object.
+
 ## Properties
 **Number** x = 0
 > Coordinate x.
