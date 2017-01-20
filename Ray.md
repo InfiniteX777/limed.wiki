@@ -1,5 +1,10 @@
 An imaginary line with an infinite length from an origin point towards the unit vector.
 
+## Properties
+**Vector2** origin - Origin point.
+
+**Vector2** direction - Unit vector.
+
 ## Functions
 **Ray** _Ray_:new(**Vector2** origin, **Vector2** direction)
 * _origin_ - Origin point.
