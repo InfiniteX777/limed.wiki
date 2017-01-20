@@ -1,17 +1,17 @@
 # Class
-[Root](https://github.com/InfiniteX777/limed/wiki/Root)
+[Root Class](https://github.com/InfiniteX777/limed/wiki/Root)
 
-[Service](https://github.com/InfiniteX777/limed/wiki/Service)
+[Service Class](https://github.com/InfiniteX777/limed/wiki/Service)
 
-Object
+[Object Class](https://github.com/InfiniteX777/limed/wiki/Object)
 
-Reference
+[Reference Class](https://github.com/InfiniteX777/limed/wiki/Reference)
 
 # API
-[Color](https://github.com/InfiniteX777/limed/wiki/Color)
+[Color API](https://github.com/InfiniteX777/limed/wiki/Color)
 
-[lemon](https://github.com/InfiniteX777/limed/wiki/lemon)
+[lemon API](https://github.com/InfiniteX777/limed/wiki/lemon)
 
-[Ray](https://github.com/InfiniteX777/limed/wiki/Ray)
+[Ray API](https://github.com/InfiniteX777/limed/wiki/Ray)
 
-[Vector2](https://github.com/InfiniteX777/limed/wiki/Vector2)
+[Vector2 API](https://github.com/InfiniteX777/limed/wiki/Vector2)
