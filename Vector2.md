@@ -17,9 +17,9 @@ Vector that holds 2 coordinates in 2D space.
 
 **Number** y = 0 - Coordinate y.
 
-**Number** mag = 0 - Magnitude. Total length of the vector.
+**Number** mag _[read-only]_ = 0 - Magnitude. Total length of the vector.
 
-**Vector2** unit = _Vector2_:new(0,0) - Unit vector.
+**Vector2** unit _[read-only]_ = _Vector2_:new(_x_,_y_) - Unit vector.
 
 ## Functions
 
