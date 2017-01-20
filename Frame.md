@@ -26,33 +26,33 @@ A static rigid rectangular body on the screen.
 > Returns the top-left point and the bottom-right point of the rectangle.
 
 ## Events
-_UI_.mouseEntered(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))
+_Frame_.mouseEntered(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))
 * _arguments_ - Passed arguments.
 
 > Fires when the mouse enters the objects area.
 
-_UI_.mouseMoved(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))
+_Frame_.mouseMoved(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))
 * _arguments_ - Passed arguments.
 
 > Fires when the mouse is moving inside the object's area.
 
-_UI_.mouseLeave(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))
+_Frame_.mouseLeave(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))
 * _arguments_ - Passed arguments.
 
 > Fires when the mouse leaves the object's area.
 
-_UI_.mouseDown(**Tuple** [arguments](https://love2d.org/wiki/love.mousepressed))
+_Frame_.mouseDown(**Tuple** [arguments](https://love2d.org/wiki/love.mousepressed))
 * _arguments_ - Passed arguments.
 
 > Fires when one of the mouse buttons were pressed inside the object's area.
 
-_UI_.mouseUp(**Tuple** [arguments](https://love2d.org/wiki/love.mousereleased))
+_Frame_.mouseUp(**Tuple** [arguments](https://love2d.org/wiki/love.mousereleased))
 * _arguments_ - Passed arguments.
 
 > Fires when one of the mouse buttons were released inside the object's area.
 
 
-_UI_.mouseWheel(**Tuple** [arguments](https://love2d.org/wiki/love.wheelmoved))
+_Frame_.mouseWheel(**Tuple** [arguments](https://love2d.org/wiki/love.wheelmoved))
 * _arguments_ - Passed arguments.
 
 > Fires when the mouse wheel is moved inside the object's area.
