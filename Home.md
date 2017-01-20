@@ -5,6 +5,12 @@ _Class_ - Also known as the _Root Object_, this is used as a reference for _Obje
 
 _Object_ - An instantiated _Class_. _Objects_ will always refer to its _Class_ for default properties if the _Object_ is not yet modified.
 
+_Inherit/Inheritance_ - To carry a preceding property.
+
+_Ancestral Class_ - If a class is inheriting another class, the class being inherited is an _Ancestral Class_. These classes can instantiate its _Descendant Class_, copying its custom properties if ever modified.
+
+_Descendant Class_ - A class inheriting another class is a _Descendant Class_. They inherit all of their _Ancestral Classes_' properties.
+
 # Class
 _[Root Class](https://github.com/InfiniteX777/limed/wiki/Root)_ - The most essential class.
 
