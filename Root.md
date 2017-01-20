@@ -4,4 +4,4 @@ Class with the highest authority.
 > Can be instantiated: No
 
 ## Available Classes
-Instance
+[Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
