@@ -9,17 +9,13 @@ The RGBA color model.
 * All Relational Operators
 
 ## Properties
-**Number** r = 0
-> Red (0-255).
+**Number** r = 0 - Red (0-255).
 
-**Number** g = 0
-> Green (0-255).
+**Number** g = 0 - Green (0-255).
 
-**Number** b = 0
-> Blue (0-255).
+**Number** b = 0 - Blue (0-255).
 
-**Number** a = 255
-> Alpha/Opacity (0-255).
+**Number** a = 255 - Alpha/Opacity (0-255).
 
 ## Functions
 
