@@ -1,7 +1,7 @@
 # Class
 [Root](https://github.com/InfiniteX777/limed/wiki/Root)
 
-Service
+[Service](https://github.com/InfiniteX777/limed/wiki/Service)
 
 Object
 
