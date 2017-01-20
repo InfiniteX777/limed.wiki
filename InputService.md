@@ -2,6 +2,10 @@ Handles user input.
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
+> Update: No
+
+> Draw: No
+
 ## Properties
 **Table** modifier _[read-only]_ - If any shift, CTRL or ALT keys are being held by the user.
 
