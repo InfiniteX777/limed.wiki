@@ -1,5 +1,7 @@
 The most basic class. This is used to instantiate most classes.
 
+> Inheritance: None
+
 ## Properties
 > None
 
@@ -16,18 +18,18 @@ The most basic class. This is used to instantiate most classes.
 **Table** _Instance_:event()
 > Creates an event handler for classes. Returns a table that can handle 'Hook' objects. Returns an event table.
 
-> _event_:fire(**Tuple** arguments)
-> * _Tuple_ - Passed arguments.
+>_event_:fire(**Tuple** arguments)
+* _Tuple_ - Passed arguments.
 
 >> Calls all hooks.
 
 >_event_:connect(**Function** callback)
-> * _callback_ - The function to be called when `event:fire()` is called.
+* _callback_ - The function to be called when `event:fire()` is called.
 
 >> Connects a _Hook_ object.
 
 >_event_:disconnect(**Hook** hook)
-> * _hook_ - The connected hook.
+* _hook_ - The connected hook.
 
 >> Disconnects a _Hook_ object.
 
