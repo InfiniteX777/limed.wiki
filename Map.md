@@ -2,6 +2,10 @@ A map sheet that can contain _Tile_, _Entity_ and _Projectile<sup>?</sup>_ objec
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
+> Update: Yes
+
+> Draw: Yes
+
 ## Properties
 **Integer** x = 32 - Total number of columns for tiles.
 
