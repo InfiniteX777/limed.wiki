@@ -2,6 +2,10 @@ A _Frame_ with a text label.
 
 > Inheritance: [Frame](https://github.com/InfiniteX777/limed/wiki/Frame)
 
+> Update: Yes
+
+> Draw: Yes
+
 ## Properties
 **String** text - The text.
 
