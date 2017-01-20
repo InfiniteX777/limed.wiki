@@ -1,4 +1,4 @@
-Standard class.
+These classes must be instantiated into an object. The class is used as a default reference for all of its objects, and therefore will change all of them when the class is changed.
 > Security Level: 3
 
 > Can be instantiated: Yes
