@@ -3,17 +3,13 @@ An animated rigid body.
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
 ## Properties
-**Sprite** sprite
-> Image representation.
+**Sprite** sprite - Image representation.
 
-**Vector2** hitbox
-> The size of the entity. The width expands at the center of its position, while the height expands upwards from its position.
+**Vector2** hitbox - The size of the entity. The width expands at the center of its position, while the height expands upwards from its position.
 
-**Vector2** position
-> The position of the entity in 2D space.
+**Vector2** position - The position of the entity in 2D space.
 
-**Vector2** velocity
-> The current momentum of the entity. Measurement is in pixels.
+**Vector2** velocity - The current momentum of the entity. Measurement is in pixels.
 
 ## Functions
 
