@@ -1,4 +1,4 @@
-These classes can only be instantiated by a service class or an ascending/ancestral class (any classes that it inherits, excluding the root class). They can only be instantiated by having a service class or an ancestral class to reference and instantiate it for you. Reference classes that were instantiated from an ancestral class will inherit their ancestor's custom properties.
+These classes can only be instantiated by a service class or an ancestral class. They can only be instantiated by having a service class or an ancestral class to reference and instantiate it for you. Reference classes that were instantiated from an ancestral class will inherit their ancestor's custom properties.
 
 > Security Level: 4
 
