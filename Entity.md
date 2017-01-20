@@ -2,6 +2,10 @@ An animated rigid body.
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
+> Update: Yes
+
+> Draw: Yes
+
 ## Properties
 **Sprite** sprite - Image representation.
 
