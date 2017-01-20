@@ -2,9 +2,9 @@ A static rigid body.
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
-> Update: Yes
+> Update: No
 
-> Draw: Yes
+> Draw: No
 
 ## Properties
 **Image** image - Representation of the object.
