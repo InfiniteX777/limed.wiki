@@ -18,7 +18,7 @@ A _Frame_ with a text label.
 
 **Boolean** textWrap - If the text should remain inside the object. This only wraps the horizontal size.
 
-**FontAsset** font = `ContentService:getFont()` - The font style. When instantiating this object, this will automatically adapt to the current font style.
+**FontAsset** font = `ContentService:getFont()` - The font style. When instantiating this object, this will automatically be set to the current font style, unless overridden.
 
 ## Functions
 > None
