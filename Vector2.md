@@ -13,17 +13,13 @@ Vector that holds 2 coordinates in 2D space.
 > Can directly do arithmetic operations with another _Vector2_ object.
 
 ## Properties
-**Number** x = 0
-> Coordinate x.
+**Number** x = 0 - Coordinate x.
 
-**Number** y = 0
-> Coordinate y.
+**Number** y = 0 - Coordinate y.
 
-**Number** mag = 0
-> Magnitude. Total length of the vector.
+**Number** mag = 0 - Magnitude. Total length of the vector.
 
-**Vector2** unit = [0, 0]
-> Unit vector.
+**Vector2** unit = _Vector2_:new(0,0) - Unit vector.
 
 ## Functions
 
