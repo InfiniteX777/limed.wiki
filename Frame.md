@@ -2,6 +2,10 @@ A static rigid rectangular body on the screen.
 
 > Inheritance: [UI](https://github.com/InfiniteX777/limed/wiki/UI)
 
+> Update: Yes
+
+> Draw: Yes
+
 ## Properties
 **Table** position - The position of the object on the screen.
 * **Vector2** offset - Offset in pixels.
