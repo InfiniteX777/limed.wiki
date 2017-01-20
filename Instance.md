@@ -2,6 +2,10 @@ The most basic class. This is used to instantiate most classes.
 
 > Inheritance: None
 
+> Update: Yes
+
+> Draw: Yes
+
 ## Properties
 > None
 
