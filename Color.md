@@ -8,6 +8,8 @@ The RGBA color model.
 * Exponentiation
 * All Relational Operators
 
+> Can directly do arithmetic operation with another _Color_ object. Arithmetic operations with numbers ignores the _alpha_ value.
+
 ## Properties
 **Number** r = 0 - Red (0-255).
 
