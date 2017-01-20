@@ -1,1 +1,8 @@
-Welcome to the limed wiki!
+# Class
+[Root](https://github.com/InfiniteX777/limed/wiki/Root)
+
+Service
+
+Object
+
+Reference
