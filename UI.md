@@ -2,6 +2,10 @@ Contains other _UI_ objects.
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
+> Update: Yes
+
+> Draw: Yes
+
 ## Properties
 **Table** elements _[read-only]_ - The collection of _UI_ objects.
 
