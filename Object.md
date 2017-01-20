@@ -1,7 +1,9 @@
 These classes must be instantiated into an object. The class is used as a default reference for all of its objects, and therefore will change all of them when the class is changed. They can also be instantiated through their ancestral classes, inheriting their custom properties.
 > Security Level: 3
 
-> Can be instantiated: `Instance:new(name)` or `AncestralClass:new(name)`
+> Can be Instantiated: `Instance:new(name)` or `AncestralClass:new(name)`
+
+> Can be Referenced: No
 
 ## Available Classes
 [Entity](https://github.com/InfiniteX777/limed/wiki/Entity)
