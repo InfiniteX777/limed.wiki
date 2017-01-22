@@ -7,15 +7,9 @@ A static rigid rectangular body on the screen.
 > Draw: Yes
 
 ## Properties
-**Table** position - The position of the object on the screen.
-* **Vector2** offset - Offset in pixels.
-* **Vector2** scale - Offset by screen size.
+**Rect** offset - The direct size and position of the rectangle in pixels.
 
-**Number** rotation - Angle in radian.
-
-**Table** size - Size of the rectangle.
-* **Vector2** offset - Size in pixels.
-* **Vector2** scale - Size by screen size.
+**Rect** scale - The size and position of the rectangle proportional to the screen size. This `Rect.rotation` negates the _offset's_ `Rect.rotation`. (`offset.rotation - scale.rotation`)
 
 **Color** fillColor - Color of the rectangle.
 
@@ -26,8 +20,8 @@ A static rigid rectangular body on the screen.
 **Boolean** hover _[read-only]_ - If the mouse is on the object or not.
 
 ## Functions
-**Vector2, Vector2** _Frame_:rect()
-> Returns the top-left point and the bottom-right point of the rectangle.
+**Rect** _Frame_:rect()
+> Returns the transformed _Rect_ object `offset+scale`.
 
 ## Events
 _Frame_.mouseEntered(**Tuple** [arguments](https://love2d.org/wiki/love.mousemoved))

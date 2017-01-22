@@ -21,6 +21,8 @@ Vector that holds 2 coordinates in 2D space.
 
 **Vector2** unit _[read-only]_ = _Vector2_:new(_x_, _y_) - Unit vector.
 
+**Vector2** perpendicular _[read-only]_ - The perpendicular vector of this vector.
+
 ## Functions
 
 **Vector2** _Vector2_:new(**Number** x = 0, **Number** y = 0)
@@ -40,6 +42,17 @@ Vector that holds 2 coordinates in 2D space.
 
 > Performs a linear interpolation between two _Vector2s_.
 
+**Rect** _Vector2_:rect(**Vector2** b)
+* _b_ - Other _Vector2_.
+
+> Instantiates a _Rect_ object with the given 2 points.
+
+**Vector2** _Vector2_:rotateToVectorSpace(**Vector2** b, **Number** rad)
+* _b_ - The center to rotate to.
+* _rad_ - Angle in radian.
+
+> Rotates the _Vector2_ around _b_ with the given _rad_.
+
 **Number, Number** _Vector2_:components()
 
 > Returns all of its properties.
@@ -47,6 +60,10 @@ Vector that holds 2 coordinates in 2D space.
 **Vector2** _Vector2_:clone()
 
 > Creates a copy of this object.
+
+**String** _Vector2_:type()
+
+> Returns the name of the API.
 
 ## Examples
 

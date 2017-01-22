@@ -30,5 +30,12 @@ Variant<**Tile, nil**>, **Vector2** _Ray_:hit(**Map** map, **Number** distance)
 
 > Returns the intersected object and the point of intersection from the _Ray_ and any objects inside the _Map_. Returns nil and the end of the _Ray_ if no intersections.
 
+Variant<**Vector2, nil**> _Ray_:lineIntersect(**Ray** ray, **Number** dis1, **Number** dis2)
+* _ray_ - The second ray to be intersected.
+* _dis1_ - The length of the first ray.
+* _dis2_ - The length of the second ray.
+
+> Returns the point of intersection between two lines, otherwise returns nil.
+
 ## Examples
 > None
