@@ -16,6 +16,8 @@ _[Ray API](https://github.com/InfiniteX777/limed/wiki/Ray)_ - A measuring line.
 
 _[Vector2 API](https://github.com/InfiniteX777/limed/wiki/Vector2)_ - Coordinates in 2D space.
 
+_[Rect API](https://github.com/InfiniteX777/limed/wiki/Rect)_ - Rectangles.
+
 # Keywords
 _Root_ - The most essential part of a set. Changing the root will affect the default properties.
 
