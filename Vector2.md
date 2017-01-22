@@ -36,6 +36,11 @@ Vector that holds 2 coordinates in 2D space.
 
 > Dot product.
 
+**Number** _Vector2_:cross(**Vector2** b)
+* _b_ - Other _Vector2_.
+
+> Cross product for 2D (Returns the z vector in 3D vector cross product).
+
 **Vector2** _Vector2_:lerp(**Vector2** b, **Number** delta)
 * _b_ - End point.
 * _delta_ - Interpolation progress (0 to 1).
