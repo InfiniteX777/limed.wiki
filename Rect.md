@@ -37,7 +37,7 @@ axis[2] = Vector2:new() -- vertical axis.
 
 > Checks if the two _Rect_ objects are overlapping. Returns the _Boolean_ if it collided and the overlapping _Vector2_.
 
-**Boolean** _Rect_:contains(**Tuple Variant<Vector2, Rect>** arguments)
+**Boolean** _Rect_:contains(**TupleVariant**<**Vector2, Rect**> arguments)
 * _arguments_ - Points and rectangles.
 
 > Checks if the given points or rectangles are completely contained by the _Rect_ object. The rectangles have to be completely inside the _Rect_ object to be considered.
