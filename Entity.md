@@ -1,4 +1,4 @@
-An animated rigid body.
+An animated rigid body. The _hitbox_ width grows from the center, while the height grows upward.
 
 > Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
 
@@ -15,12 +15,19 @@ An animated rigid body.
 
 **Vector2** velocity - The current momentum of the entity. Measurement is in pixels.
 
+**Number** motion - Horizontal voluntary movement of the entity. The higher the number, the faster it goes. Speed is calculated per second. `motion/second`
+
+**Number** gravity - How fast the entity falls.
+
+Variant<**Map, nil**> - The world the entity is in.
+
+Variant<**Tile, nil**> - The tile the entity is standing on. nil if none, meaning the entity is in mid-air.
+
 ## Functions
 
-Variant<**Tile, nil**> _Entity_:isGrounded(**Map** map)
-* _map_ - The map being simulated.
+**Rect** _Entity_:rect()
 
-> Checks if the entity is standing on a tile. Returns the _Tile_, otherwise nil.
+> Returns the _hitbox_ of the _Entity_ transformed to its _position_.
 
 **nil** _Entity_:push(**Vector2** force)
 * _force_ - Added force per second measured in pixels.

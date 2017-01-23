@@ -12,7 +12,7 @@ _[Color API](https://github.com/InfiniteX777/limed/wiki/Color)_ - RGBA color mod
 
 _[lemon API](https://github.com/InfiniteX777/limed/wiki/lemon)_ - Commonly used functions.
 
-_[Ray API](https://github.com/InfiniteX777/limed/wiki/Ray)_ - A measuring line.
+_[Line API](https://github.com/InfiniteX777/limed/wiki/Line)_ - A line from point A to point B.
 
 _[Vector2 API](https://github.com/InfiniteX777/limed/wiki/Vector2)_ - Coordinates in 2D space.
 

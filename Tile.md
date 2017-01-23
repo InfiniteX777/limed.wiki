@@ -13,6 +13,8 @@ A static rigid body.
 
 **Boolean** collision = true - Can affect other rigid bodies and _Rays_.
 
+**Number** friction = 0.4 - How slippery the tile is. `0 = completely slippery`
+
 ## Functions
 > None
 

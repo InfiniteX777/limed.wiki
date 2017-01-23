@@ -18,6 +18,12 @@ The most basic class. This is used to instantiate most classes.
 
 > Creates a new class and inherits the preceding classes. Calling this function on a descendant class will copy all of its properties. Returns a function that needs to be executed to successfully create the class.
 
+**Table** _Instance_:api(**Table** meta, Variant<**Table, nil**> func, Variant<**Function, nil**> const)
+* _meta_ - The metatable of the API.
+* _func_ - Functions of the API.
+* _const_ - The constructor of the API.
+
+> Creates a new API. _meta_ is returned but with a constructor `API:new(...)`. The _func_ table is automatically hooked to the constructor. If _const_ is nil, you cannot construct the API. _func_ is optional.
 
 **Table** _Instance_:event()
 > Creates an event handler for classes. Returns a table that can handle 'Hook' objects. Returns an event table.
