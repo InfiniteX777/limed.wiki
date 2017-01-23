@@ -17,7 +17,7 @@ A map sheet that can contain _Tile_, _Entity_ and _Projectile<sup>?</sup>_ objec
 * **Image** image - Source.
 * **Integer** parallax - distance from the screen.
 
-**Table** maks - Top-most image.
+**Table** mask - Top-most image.
 * **Image** image - Source.
 * **Integer** parallax - distance from the screen.
 
