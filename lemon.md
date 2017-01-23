@@ -30,7 +30,7 @@ Commonly used functions.
 * _b_ - Table to give new values.
 * _overwrite_ - If _true_, overwrites existing similar values.
 
-> Merges two tables. Can combine functions and tables. Returns _a_ table.
+> Merges two tables. Can combine functions and tables. Returns table _a_.
 
 ## Examples
 > None
