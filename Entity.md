@@ -19,9 +19,9 @@ An animated rigid body. The _hitbox_ width grows from the center, while the heig
 
 **Number** gravity - How fast the entity falls.
 
-Variant<**Map, nil**> - The world the entity is in.
+Variant<**Map, nil**> map - The world the entity is in.
 
-Variant<**Tile, nil**> - The tile the entity is standing on. nil if none, meaning the entity is in mid-air.
+Variant<**Tile, nil**> ground - The tile the entity is standing on. nil if none, meaning the entity is in mid-air.
 
 ## Functions
 
