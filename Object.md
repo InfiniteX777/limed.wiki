@@ -6,12 +6,10 @@ These classes must be instantiated into an object. The class is used as a defaul
 > Can be Referenced: No
 
 ## Available Classes
-[Entity](https://github.com/InfiniteX777/limed/wiki/Entity)
-
 [Hook](https://github.com/InfiniteX777/limed/wiki/Hook)
 
 [Map](https://github.com/InfiniteX777/limed/wiki/Map)
 
-[Tile](https://github.com/InfiniteX777/limed/wiki/Tile)
+[Rigid](https://github.com/InfiniteX777/limed/wiki/Rigid) > [Entity](https://github.com/InfiniteX777/limed/wiki/Entity)
 
 [UI](https://github.com/InfiniteX777/limed/wiki/UI) > [Frame](https://github.com/InfiniteX777/limed/wiki/Frame) > [Label](https://github.com/InfiniteX777/limed/wiki/Label)

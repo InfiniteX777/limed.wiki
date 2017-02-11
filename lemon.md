@@ -32,5 +32,35 @@ Commonly used functions.
 
 > Merges two tables. Can combine functions and tables. Returns table _a_.
 
+**Vector2** _lemon_.line.closest(**Vector2** a, **Vector2** b, **Vector2** c)
+* _a_ - Start point of the line.
+* _b_ - End point of the line.
+* _c_ - Assessed point.
+
+> Returns the closest point along the line to point _c_.
+
+Variant<**Vector2, nil**> _lemon_.line.lineIntersect(**Vector2** a, **Vector2** b, **Vector2** c, **Vector2** d)
+* _a_ - Start point of line A.
+* _b_ - End point of line A.
+* _c_ - Start point of line B.
+* _d_ - End point of line B.
+
+> Returns the intersection point between the two lines, otherwise returns nil.
+
+Variant<**Vector2, nil**> _lemon_.line.circleIntersect(**Vector2** a, **Vector2** b, **Vector2** c, **Number** r)
+* _a_ - Start point of the line.
+* _b_ - End point of the line.
+* _c_ - Center of the circle.
+* _r_ - Radius of the circle.
+
+> Returns the intersection point between the line and the circle, otherwise returns nil.
+
+Variant<**Vector2, nil**> _lemon_.line.rectIntersect(**Vector2** a, **Vector2** b, **Rect** rect)
+* _a_ - Start point of the line.
+* _b_ - End point of the line.
+* _rect_ - The rectangle.
+
+> Returns the intersection point between the line and the rectangle, otherwise returns nil.
+
 ## Examples
 > None

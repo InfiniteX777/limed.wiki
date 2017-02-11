@@ -13,7 +13,7 @@ A static rigid rectangular body on the screen.
 
 **Color** fillColor - Color of the rectangle.
 
-**Color** outlineColor - Color of the outline of the rectangle.
+**Color** lineColor - Color of the outline of the rectangle.
 
 **Image** image - Image of the rectangle. Image is stretched accordingly to the object's size.
 

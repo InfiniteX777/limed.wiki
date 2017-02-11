@@ -1,38 +1,56 @@
-An animated rigid body. The _hitbox_ width grows from the center, while the height grows upward.
+An animated _Rigid_ object.
 
-> Inheritance: [Instance](https://github.com/InfiniteX777/limed/wiki/Instance)
+> Inheritance: [Rigid](https://github.com/InfiniteX777/limed/wiki/Rigid)
 
 > Update: Yes
 
 > Draw: Yes
 
 ## Properties
-**Sprite** sprite - Image representation.
+**Number** motion - The horizontal movement of the entity.
 
-**Vector2** hitbox - The size of the entity. The width expands at the center of its position, while the height expands upwards from its position.
+**Number** slope = math.pi/2-math.pi/6 - The highest slope it can climb.
 
-**Vector2** position - The position of the entity in 2D space.
+**Table** ground _[read-only]_ - A collection of _Rigid_ objects that it is standing on.
 
-**Vector2** velocity - The current momentum of the entity. Measurement is in pixels.
+**Number** groundcount _[read-only]_ - Total number of _Rigid_ objects that it is standing on.
 
-**Number** motion - Horizontal voluntary movement of the entity. The higher the number, the faster it goes. Speed is calculated per second. `motion/second`
+**String** state = "idle" - The current state of the entity.
+```
+"idle" - The entity is not moving at all.
+"walk" - the entity is voluntarily moving.
+"run" - The entity is voluntarily moving with `Entity.run = true`.
+"shift" - The entity is involuntarily moving.
+"jump" - The entity is moving upwards.
+"fall" - The entity is moving downwards.
+```
 
-**Number** gravity - How fast the entity falls.
+**Boolean** run = false - If the entity is running.
 
-Variant<**Map, nil**> map - The world the entity is in.
+**Number** runMultiplier = 2 - Speed multiplier when running.
 
-Variant<**Tile, nil**> ground - The tile the entity is standing on. nil if none, meaning the entity is in mid-air.
+**Table** animation - A list of animation for the entity. The first item of each state is the default, while the rest will have a decreasing chance of being triggered.
+* **Table** idle - Idle animation.
+* **Table** walk - Walk animation.
+* **Table** run - Run animation.
+* **Table** shift - Shift animation.
+* **Table** jump - Jump animation.
+* **Table** fall - Fall animation.
 
 ## Functions
 
-**Rect** _Entity_:rect()
+**Boolean** _Entity_:isGrounded()
 
-> Returns the _hitbox_ of the _Entity_ transformed to its _position_.
+> Returns true if the _Entity.groundcount_ is more than 0, otherwise false.
 
-**nil** _Entity_:push(**Vector2** force)
-* _force_ - Added force per second measured in pixels.
+**nil** _Entity_:act(**String** state)
+* _state_ - The next state it will try to act.
 
-> Pushes the entity towards the given _force_.
+> Tries to change its state if its not in that state yet.
+
+**nil** _Entity_:animate()
+
+> Sets the right state for the entity.
 
 ## Events
 > None

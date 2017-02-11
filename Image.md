@@ -15,6 +15,8 @@ An image.
 
 **Integer** height - Image height.
 
+**Boolean** flip = false - If the image should be flipped or not.
+
 ## Functions
 **nil** _Image_:bake(**Integer** width, **Integer** height)
 * _width_ - Width per frame.
