@@ -28,7 +28,7 @@ A physical object for _Map_ objects.
 ## Functions
 
 **nil** _Rigid_:bake(**love.World** world, **love.Body** body, **love.Shape** shape, **love.Fixture** fixture, **Image** image)
-* _body_ - The world.
+* _world_ - The world.
 * _body_ - The body.
 * _shape_ - The shape.
 * _fixture_ - The fixture.
